@@ -1,0 +1,22 @@
+.bigc{
+    background-color: black;
+    left: 0px;
+    top: 0px;
+    opacity: 0.9;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 1;
+    display: none;
+}
+.bigc .smallc{
+    position: absolute;
+    background-color: coral;
+    width: 40%;
+    left: 25%;
+    z-index: 4;
+    display: none;
+    padding: 20px;
+    border-radius: 20px;
+}
+

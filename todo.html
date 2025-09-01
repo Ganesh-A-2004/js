@@ -1,0 +1,24 @@
+<input id="inputtask">
+<button onclick="add()">Add Task</button>
+<ul id="container">  
+</ul>
+<script>
+    let containsList = []
+    var unorderList = document.getElementById("container")
+    var inpvalue = document.getElementById("inputtask")
+    function add(){
+        var addingTask = document.createElement("li")
+        if(containsList.includes(inpvalue.value.toLowerCase())){
+            alert("Task is already exists in the list")
+        }
+        else{
+            containsList.push(inpvalue.value.toLowerCase())
+            addingTask.innerHTML = inpvalue.value + "<button onclick='Delete(event)'>Delete Task</button>"
+            unorderList.append(addingTask)
+        }
+        
+    }
+    function Delete(event){
+        event.target.parentElement.remove()
+    }
+</script>

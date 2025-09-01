@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>BookSky</title>
+</head>
+<body>
+    <!-- Head of the page -->
+    <div class="navbar">
+        <h1>BookSky</h1>
+    </div>
+    <!-- Big container contains all the booklist -->
+    <div class="container">
+    <div class="booklist-container">
+        <h2>Rich Dad Poor Dad</h2>
+        <h3>Steven paul</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ab dolorem qui tenetur ullam possimus blanditiis veniam error adipisci, voluptates cumque, ipsa repellendus sint voluptate id, beatae dolor perferendis fugiat numquam! Eligendi repellat corrupti tempora architecto, iusto, voluptas error dolorem, reprehenderit vel aperiam commodi quod. Totam dolores perspiciatis repellendus fuga aperiam.</p>
+        <button class="delete-button" onclick="deleteList(event)">Delete</button>
+    </div>
+    <button class="add-button">+</button>
+
+    <div class="popup-outer">
+        <div class="popup-inner">
+            <h2>Add book</h2>
+            <form>
+                <input type="text" placeholder="Enter Book Title" id="book-title-input">
+                <input type="text" placeholder="Enter Book Author" id="book-author-input">
+                <textarea type="text" placeholder="Enter Book Description" id="book-description-input"></textarea>
+                <button class="add-book-button">Add Book</button>
+                <button class="cancel-popup-button">Cancel</button>
+            </form>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

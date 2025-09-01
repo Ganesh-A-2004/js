@@ -1,0 +1,199 @@
+
+
+<!-- insertAdjacentElement: beforebegib, beforeend, afterbegin, afterend: condition add only element, so create element then add-->
+ <!-- append, prepend -->
+<!-- queryselector: can select ID(using "#hello"), class(using ".hello"), using tag(using "h1" like tags) it only appilcable to the first tag it see
+to select all tags(or)id(or)class querySelectorAll  -->
+<!--getElementbyID: only selecting the id 
+similarly getElementbyClassName & getElementByTagName -->
+<!-- innerhtml: the content would be displayed along with the HTML power like h1, h2 and so on-->
+
+<!-- Delete H1 tags
+  we can write functions also, onclick=deleteItem(), define the fn below in script
+  we can use event for this in simple(wherever this, event also possible)
+ <h1 onclick="this.textContent=''" >One</h1>
+ <h1 onclick="this.textContent=''" >Two</h1>
+ <h1 onclick="this.textContent=''" >Three</h1>
+ <h1 onclick="this.textContent=''" >Four</h1>
+ <h1 onclick="this.textContent=''" >Five</h1>
+ <h1 onclick="this.textContent=''" >Six</h1>
+  -->
+
+
+
+<!-- show the value as H1 when the button pressed -->
+
+<!-- using event function: event has all the details  -->
+ <!-- <h1 id="showtext">Name</h1>
+ <button  onclick="addtoh1(event)">Ganesh</button>
+ <button  onclick="addtoh1(event)">Aadhi</button>
+ <button  onclick="addtoh1(event)">udhai</button>
+ <script>
+    function addtoh1(event){
+        document.getElementById("showtext").textContent=event.target.textContent
+        // in even target is complete button, button.textcontent gives the name of button
+    }
+    
+ </script> -->
+
+
+ <!-- using this function -->
+ <!-- <h1 id="showtext">Name</h1>
+ <button  onclick="addtoh1(this)">Ganesh</button>
+ <button  onclick="addtoh1(this)">Aadhi</button>
+ <button  onclick="addtoh1(this)">udhai</button>
+ <script>
+    function addtoh1(button){
+        document.getElementById("showtext").textContent=button.textContent
+    }
+    
+ </script> -->
+
+
+
+<!-- Change button color -->
+ <!-- <button id="change1" onclick="change()">Change color</button>
+ <script>
+    var butt = document.getElementById("change1")
+    function change(){
+        butt.style.backgroundColor="blue"
+    }
+
+ </script> -->
+
+<!-- Adding h1 to div -->
+<!-- <button id="add" onclick="repeat()">ADD</button>
+<div id="divi"></div>
+<script>
+    function repeat(){
+        var head = document.createElement("h1")
+        head.textContent="Hello"
+        divi.append(head)
+
+    }
+</script> -->
+
+
+<!-- Event Listener -->
+<!-- <input id="inputstr" placeholder="Type Here" onkeyup="update()">  -->
+<!--  onkeyup, down, press -->
+<!-- <p id="frominput">hi</p>
+<script>
+    // document.getElementById("inputstr").addEventListener("input",function(){
+    //     document.getElementById("frominput").textContent=this.value
+    // })
+    function update(){
+        document.getElementById("frominput").textContent=document.getElementById("inputstr").value
+    }
+</script> -->
+
+
+
+<!-- experiments on css -->
+<!-- <style>
+    div{
+        width: 300px;
+        height: 200px;
+        background-color: aqua;
+
+    }
+    .colorwidth{
+        width: 100%;
+        background-color: brown;
+        transition: 3s;
+    }
+
+
+</style>
+<div id="box"></div>
+<button onclick="change()">Change color & Box</button>
+<script>
+    var BOX = document.getElementById("box")
+    function change(){
+        BOX.setAttribute("class","colorwidth")
+    }
+</script> -->
+
+
+<!-- Guess the number from 1 to 10 -->
+ <!-- <p>Guess the number from 1 to 10</p>
+ <input id="innum">
+ <button onclick="guess()">Guess</button>
+ <p>Total Score:</p>
+ <p id="score">10</p>
+ <p id="message"></p>
+ <script>
+    var random = Math.floor(Math.random()*10)+1
+    var getValue = Number(document.getElementById("innum").value)
+    var totalPoint = 10
+    function guess(){
+        var getValue = document.getElementById("innum").value
+        if(random==getValue){
+            document.getElementById("message").textContent="🎉 You won!"
+            alert("You won")
+        }
+        else{
+            totalPoint--
+            document.getElementById("score").textContent=totalPoint
+            document.getElementById("message").textContent="❌ You are wrong-----Try Again:)"
+        }
+    }
+    
+ </script> -->
+ 
+
+
+<!-- Adding two elements using button -->
+<!-- getting inputs from users and add it dynamically -->
+<!-- <input id="num1">
+<input id="num2">
+<button onclick="adding()">Add</button>
+<p id="result">Result</p>
+
+<script>
+    var n1 = document.getElementById("num1")
+    var n2 = document.getElementById("num2")
+    var finall = document.getElementById("result")
+    function adding(){
+        var a1 = Number(n1.value)
+        var  a2 = Number(n2.value)
+        var totalVal = a1+a2
+        finall.textContent=totalVal
+    }
+</script> -->
+
+
+
+ <!-- <body>
+    <h1 id="title">Hello World</h1>
+    <script>
+        var pr = document.getElementById("title")
+        console.log(pr.textContent)
+        pr.textContent="Hey World"
+    </script>
+ </body> -->
+ 
+
+
+ <!-- Event and Event handlers: Incidents that occurs around the browser -->
+
+<!-- <body>
+    <h1 id="hello">Hello world</h1>
+    <button onclick=change()>change</button>
+    <script>
+        var changeH1 = document.getElementById("hello")
+        function change(){
+            changeH1.textContent="Bye World"
+        }
+    </script>
+</body> -->
+
+
+<!-- Search different types of eveny handlers -->
+
+
+
+
+
+
+
